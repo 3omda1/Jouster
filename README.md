@@ -84,9 +84,9 @@ minivault/
 
 ## 🚀 Production Roadmap
 
-**Short-term**: Real model integration, API layer, Kubernetes deployment
-**Medium-term**: Model registry, monitoring dashboards, security hardening
-**Long-term**: Multi-model support, A/B testing, auto-scaling
+1. **Short-term**: Real model integration, API layer, Kubernetes deployment
+2. **Medium-term**: Model registry, monitoring dashboards, security hardening
+3. **Long-term**: Multi-model support, A/B testing, auto-scaling
 
 
 ## 📈 Performance Requirements
