@@ -1,0 +1,11 @@
+{
+  "model": "test-model-v1",
+  "input": "Hello world",
+  "output": "Mock response to: Hello world",
+  "parameters": {
+    "max_tokens": 100,
+    "temperature": 0.7
+  },
+  "processing_time_ms": 2002,
+  "timestamp": "2025-08-02T14:22:31.758365+00:00"
+}
