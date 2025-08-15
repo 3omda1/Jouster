@@ -49,14 +49,6 @@ cat output.json
 - Writes dummy output to `output.json`
 - Comprehensive error handling and logging
 
-### Container Application (`inference_stub.sh`)
-Simple Bash script inside container that:
-- Reads mounted `input.json` file
-- Prints "Inference stub started" 
-- Simulates processing with sleep
-- Writes mock response to `output.json`
-
-
 ## 📊 Structured Logging
 
 All components use JSONL format:
